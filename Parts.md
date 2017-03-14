@@ -6,7 +6,7 @@
 - Basic RC car from any common store(Amazon, Walmart, etc). The average car should come with two DC motors, one to power the rear axel and one to power the front steering column
 - iPHone(I will be using an iPhone 6) with the application "LightBlue Explorer" 
 
-The L293D Driver allows for up to 4 DC motors, 2 servo motors or 2 stepper motors to be powered. It can be powered externally or from the Arduino, but for this operations it will be powered from the 4 AA batteries that fit into the power supply spot in the bottom of the car's frame. 
+The L293D Driver allows for up to 4 DC motors, 2 servo motors or 2 stepper motors to be powered. It can be powered externally or from the Arduino, but for this operations it will be powered from the 4 AA batteries that fit into the power supply spot in the bottom of the car's frame. ![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/L293D%20Driver.jpg?raw=true)
 
 The HM-10 Bluetooth Module is made by multiple companies but there are also fake or not fully functional models you can receive so be careful when purchasing this item. The connection for this module to the Arduino is fairly simple, just make sure to switch the RX with TX pins from the module to the Arduino. The diagram below shows this better. 
 
