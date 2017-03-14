@@ -6,3 +6,5 @@ The main objective in this project is to take apart an RC car and transform it i
 ![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/top_view.jpg?raw=true)
 
 This is the top view of the car. As you can see the motor driver fits into a certain number of pins sitting directly on top of the Arduino. The 2 DC motors are located at the front and back of the car, front is towards the right. Both motors connect directly into the M2 and M3 ports on the driver shield. While the switch for the power supply is located on the side of
+
+![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/sideview.jpg?raw=true)
