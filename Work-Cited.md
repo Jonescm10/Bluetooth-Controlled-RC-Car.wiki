@@ -1,0 +1,10 @@
+I used a couple other examples or "Instructables" to help lead me in the right direction for this project in different areas so here are the links to them. 
+
+This first one is kind of similar to my project except he built his own car and used a different motor driving chip.
+http://www.instructables.com/id/Bluetooth-DIY-RC-Car-With-IOS/?ALLSTEPS
+
+This helped me to implement the Adafruit Motor shield library by understanding the commands needed to manipulate the motors in the correct direction and speed. 
+http://learn.linksprite.com/arduino/shields/motor-shield-user-manual/
+
+This page gave me the original idea of what I wanted to do. It helped show how easy it is to take the original PCB out so I replace it with my own system to control the car. 
+http://www.instructables.com/id/Autonomous-Control-of-RC-Car-Using-Arduino/
