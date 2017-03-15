@@ -1,4 +1,5 @@
-I used a couple other examples or "Instructables" to help lead me in the right direction for this project in different areas so here are the links to them. 
+I used a couple other examples or "Instructables" to help lead me in the right direction for this project in different areas so here are the links to them. I included the Arduino API reference link as well because it helped me the most with syntax of different commands. 
+https://www.arduino.cc/en/Reference/HomePage
 
 The first one is kind of similar to my project except he built his own car and used a different motor driving chip.
 
