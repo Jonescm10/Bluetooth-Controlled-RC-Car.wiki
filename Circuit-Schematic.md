@@ -1,0 +1,1 @@
+Below is a replica of the circuit I am using. 
