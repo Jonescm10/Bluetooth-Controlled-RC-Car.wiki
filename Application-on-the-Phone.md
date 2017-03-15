@@ -1,0 +1,1 @@
+The application that I am using to control the car is called "LightBlue Explorer." It is a very functional app that allows you to connect very easily to the HM-10 Bluetooth module. The module should show up right away and when properly connect your screen should look like this. 
