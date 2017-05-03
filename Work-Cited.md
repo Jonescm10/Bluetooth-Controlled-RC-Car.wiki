@@ -1,3 +1,5 @@
+**Objective 1** 
+
 I used a couple other examples or "Instructables" to help lead me in the right direction for this project in different areas so here are the links to them. I also have included the Arduino API reference link at the end of this because it helped me the most with syntax of different commands. 
 
 The first one is kind of similar to my project except he built his own car and used a different motor driving chip.
@@ -13,3 +15,6 @@ The third link gave me the original idea of what I wanted to do. It helped show 
 http://www.instructables.com/id/Autonomous-Control-of-RC-Car-Using-Arduino/
 
 https://www.arduino.cc/en/Reference/HomePage
+
+**Objective 2**
+
