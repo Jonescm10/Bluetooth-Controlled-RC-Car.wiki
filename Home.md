@@ -1,4 +1,4 @@
-**Objective**
+**Objective 1**
 
 The main objective in this project is to take apart an RC car and transform it into one that can be controlled via Bluetooth. I used an Arduino Mega 2560, HM-10 Bluetooth module, L293D Driver shield, and the two DC motors that came with the RC car to make this happen.This is not an overly complicated project, but there are multiple parts that go in to this transformation that have a very specific placement and role. 
 
@@ -11,3 +11,8 @@ This is the top view of the final product. As you can see the motor driver fits 
 Side view.
 ![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/Bluetooth_rearview.jpg?raw=true)
 Rear view where Bluetooth module is connected.
+
+
+**Objective 2**
+
+The secondary objective for this project is to create a second mode that the car can function on. This mode will have slight modifications including a ultrasonic sensor and a few structural changes. These changes will allow the car to run completely on its own. The ultrasonic sensors will be able to detect an object a certain distance away, process that information and respond accordingly to dodge the object. 
