@@ -3,6 +3,7 @@
 - Arduno Mega 2560 (can use Ardunio UNO as well)
 - L293D Driver 
 - HM-10 Bluetooth 4.0 Module
+- HC-SR04 Ultrasonic Sensor
 - Basic RC car from any common store(Amazon, Walmart, etc). The average car should come with two DC motors, one to power the rear axel and one to power the front steering column
 - iPHone(I will be using an iPhone 6) with the application "LightBlue Explorer" 
 
@@ -11,5 +12,6 @@ The L293D Driver allows for up to 4 DC motors, 2 servo motors or 2 stepper motor
 The HM-10 Bluetooth Module is made by multiple companies but there are also fake or not fully functional models you can receive so be careful when purchasing this item. The connection for this module to the Arduino is fairly simple, just make sure to switch the RX with TX pins from the module to the Arduino. The diagram below shows this better.
  ![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/Sunfounder_HM-10.png?raw=true)
 
+The HC-SR04 Ultrasonic sensor I used was made by Sunfounder. It can provide a stable signal for an accurate reading up to 5m and then still have some reading up to 7m. Operating at 5 volts it uses the "MCU STC15W104" which has a built in clock. The wiring of this sensor can be viewed under "Objective 2" on the Circuit Diagram page, but it is quite simple. The VCC and Ground are soldered on to the motor driver at the 5 volt and common ground ports respectively. ![](https://www.sunfounder.com/media/catalog/product/cache/1/thumbnail/75x/9df78eab33525d08d6e5fb8d27136e95/5/_/5_7_12.jpg) 
 
 
