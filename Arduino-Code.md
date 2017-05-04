@@ -37,6 +37,8 @@ The next example of coding shows the start of the loop. I have created a switch 
 
 **Objective 2**
 
+I have uploaded my full code and also just the code to make the car autonomous.
+
 For the implementation of the second objective it did not require too much more code to add. You do need to make sure to "#include" the ultrasonic library for the code to function properly and I have uploaded for convenience. I simply placed a while loop inside of a separate case for the command "a" that will run until it sees the command "s". After which the car will be back in the Bluetooth's control. Below is the added case to allow the autonomous mode. The reason for the middle "else if" statement is because whenever I first turned on my car the ultrasonic sensor would read zero. This caused the car to begin reversing as if something was in front of it. So that fixed the code to allow it to run as desired. The final else statement is for when an object is sensed a foot away. It causes the car to cut power to the rear axel slowing down slightly, reverse back and to the left and then move forward and to the right a little to dodge the object that may be in its way. 
 
     case 'a':
