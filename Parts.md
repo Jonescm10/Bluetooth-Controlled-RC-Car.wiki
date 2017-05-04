@@ -4,6 +4,8 @@
 - L293D Driver 
 - HM-10 Bluetooth 4.0 Module
 - HC-SR04 Ultrasonic Sensor
+- popsicle sticks
+- glue and/or tape
 - Basic RC car from any common store(Amazon, Walmart, etc). The average car should come with two DC motors, one to power the rear axel and one to power the front steering column
 - iPHone(I will be using an iPhone 6) with the application "LightBlue Explorer" 
 
