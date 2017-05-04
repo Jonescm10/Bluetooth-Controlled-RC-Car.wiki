@@ -1,6 +1,6 @@
 **Parts List:**
 
-- Arduno Mega 2560 (can use Ardunio UNO as well)
+- Arduno Mega 2560 (can use Ardunio UNO as well just requires more soldering)
 - L293D Driver 
 - HM-10 Bluetooth 4.0 Module
 - HC-SR04 Ultrasonic Sensor
