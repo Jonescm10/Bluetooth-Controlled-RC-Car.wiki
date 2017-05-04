@@ -37,3 +37,42 @@ The next example of coding shows the start of the loop. I have created a switch 
 
 **Objective 2**
 
+For the implementation of the second object it did not require too much more code to add. I simply placed a while loop inside of a separate case for the command "a" that will run until it sees the command "s". After which the car will be back in the Bluetooth's control. Below is the added case to allow the autonomous mode.
+
+    case 'a':
+
+
+             while (Serial3.read() != 's') {
+
+
+              int i = ultrasonic.Ranging(INC);
+              motor2.run(RELEASE);
+
+              if ( i > 12 ) {
+                motor2.run(FORWARD);
+                
+
+              }
+              else if (i == 0) {
+                motor2.run(FORWARD);
+              }
+              else {
+                motor2.run(RELEASE);
+
+                motor2.run(BACKWARD);
+                delay(1500);
+
+                motor3.run(BACKWARD);
+                delay(1000);
+
+            motor2.run(FORWARD);
+            motor3.run(FORWARD);
+            delay(1000);
+
+            motor3.run(RELEASE);
+            Serial.print(ultrasonic.Ranging(INC));
+          }
+        }
+        motor2.run(RELEASE);
+        break;
+ 
