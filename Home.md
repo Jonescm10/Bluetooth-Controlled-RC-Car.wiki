@@ -16,3 +16,8 @@ Rear view where Bluetooth module is connected.
 **Objective 2**
 
 The secondary objective for this project is to create a second mode that the car can function on. This mode will have slight modifications including a ultrasonic sensor and a few structural changes. These changes will allow the car to run completely on its own. The ultrasonic sensors will be able to detect an object a certain distance away, process that information and respond accordingly to dodge the object. 
+
+![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/ECE387_FInalPictures/topview_final.jpg?raw=true)
+
+
+
