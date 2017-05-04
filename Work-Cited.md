@@ -17,8 +17,13 @@ http://www.instructables.com/id/Autonomous-Control-of-RC-Car-Using-Arduino/
 https://www.arduino.cc/en/Reference/HomePage
 
 **Objective 2**
-
-This website was used to understand the ultrasonic sensor, download its library, and help me get started with a little code to read the incoming information from the sense.
+For the second objective I only used two websites to help gain information on the ultrasonic sensor so here they are.
+The first website was used to understand the ultrasonic sensor, download its library, and help me get started with a little code to read the incoming information from the sense.
 
 https://www.embeddedrelated.com/showarticle/510.php
+
+This second website just helped with more general information on the sensor and ideas to start code. 
+
+http://randomnerdtutorials.com/complete-guide-for-ultrasonic-sensor-hc-sr04/
+
 
