@@ -8,5 +8,6 @@ f = Forward,
 b = Backward,
 l = Forward and Left,
 r = Forward and Right
+a = Autonomously Run
 
 ![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/Command%20Screen.jpg?raw=true)
