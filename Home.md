@@ -19,5 +19,5 @@ The secondary objective for this project is to create a second mode that the car
 
 ![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/ECE387_FInalPictures/topview_final.jpg?raw=true)
 
-
+![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/ECE387_FInalPictures/frontview_Final.jpg?raw=true)
 
