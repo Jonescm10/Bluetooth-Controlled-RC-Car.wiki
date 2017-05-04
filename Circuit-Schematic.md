@@ -5,3 +5,5 @@ Below is a replica of the circuit I have implemented. The motor shield is positi
 (These diagrams were produced on Fritzing)
 
 **Objective 2**
+
+Our next diagram shows the circuit containing the Ultrasonic Sensor and its proper connections. It only has four pins two of which are ground and Vcc so those are self explanatory. All that you need to do is make sure the other two Echo and Trig pins are connected to the digital pulse width modulation ports.
