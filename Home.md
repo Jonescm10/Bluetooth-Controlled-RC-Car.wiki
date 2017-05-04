@@ -18,7 +18,7 @@ Rear view where Bluetooth module is connected.
 
 The secondary objective for this project is to create a second mode that the car can function on. This mode will have slight modifications including a ultrasonic sensor and a few structural changes. These changes will allow the car to run completely on its own. The ultrasonic sensors will be able to detect an object a certain distance away, process that information and respond accordingly to dodge the object. 
 
-**Changes to Previous Car**
+**Changes From Objective 1's Car**
 
 From the overview in this first picture you can see that several things have changed on the car. I have soldered on 5 more wires to the motor driver so that the ports it rests in on the Arduino can be used. I also cut off a few parts of the RC car's frame so that the Arduino can rest flatter on the chassis and is no longer suspended as you can see in the second picture on this page. Then in the next picture below you can see the front of the car where the ultrasonic sensor has been mounted onto a popsicle stick surface. The third picture shows the new mounting of the bluetooth module that previously would just rest on the back bouncing around a little. 
 
