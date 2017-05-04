@@ -41,17 +41,12 @@ For the implementation of the second object it did not require too much more cod
 
     case 'a':
 
-
              while (Serial3.read() != 's') {
-
-
               int i = ultrasonic.Ranging(INC);
               motor2.run(RELEASE);
 
               if ( i > 12 ) {
                 motor2.run(FORWARD);
-                
-
               }
               else if (i == 0) {
                 motor2.run(FORWARD);
