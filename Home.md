@@ -19,7 +19,7 @@ The secondary objective for this project is to create a second mode that the car
 
 **Changes to Previous Car**
 
-From the overview in this first picture you can see that several things have changed on the car. I have soldered on
+From the overview in this first picture you can see that several things have changed on the car. I have soldered on 5 more wires to the motor driver so that the ports it rests in on the Arduino can be used. Then in the next picture you can see the front of the car where the ultrasonic sensor has been mounted onto a popsicle stick surface. The third picture then shows the new mounting of the bluetooth module that previously would just rest on the back bouncing around a little. 
 
 ![](https://github.com/Jonescm10/Bluetooth-Controlled-RC-Car/blob/master/ECE387_FInalPictures/topview_final.jpg?raw=true)
 
