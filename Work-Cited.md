@@ -18,7 +18,7 @@ https://www.arduino.cc/en/Reference/HomePage
 
 **Objective 2**
 For the second objective I only used two websites to help gain information on the ultrasonic sensor so here they are.
-The first website was used to understand the ultrasonic sensor, download its library, and help me get started with a little code to read the incoming information from the sense.
+The first website was used to understand the ultrasonic sensor, download its library, and help me get started with a little code to read the incoming information from the sensor.
 
 https://www.embeddedrelated.com/showarticle/510.php
 
