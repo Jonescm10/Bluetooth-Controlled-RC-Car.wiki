@@ -1,4 +1,4 @@
-For this project there are two objectives. Each page goes into details of what you need to do to specifically for both objective 1 and 2. Objective 1 was the midterm and objective 2 is the final.
+For this project there are two objectives. Each page goes into details of what you need to do specifically for both objective 1 and 2. Objective 1 was the midterm and objective 2 is the final.
 
 
 **Objective 1**
